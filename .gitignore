@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+guion_tiktok_viral.txt
+test_bug.py
+test_res.py
